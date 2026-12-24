@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 15:10:09 CST",
+  "updated_at": "2026-12-24 22:12:28 CST",
   "stocks": {
     "2330.TW": {
       "ticker": "2330.TW",
@@ -25,7 +25,7 @@
       "prediction": {
         "horizon_days": 5,
         "direction": "看漲",
-        "prob_up": 67.1,
+        "prob_up": 66.8,
         "val_accuracy": 44.7,
         "train_samples": 422
       },
@@ -4148,47 +4148,30 @@
       "name": "元大台灣50 (0050)",
       "date": "2026-12-24",
       "close": 89.25,
-      "prev_close": 90.45,
-      "change": -1.2,
-      "change_pct": -1.33,
-      "ma5": 89.23,
-      "ma20": 91.61,
-      "ma60": 100.33,
-      "rsi14": 43.87,
-      "macd_hist": 0.29,
-      "vol_ratio": 0.46,
-      "score": 0,
+      "prev_close": 87.05,
+      "change": 2.2,
+      "change_pct": 2.53,
+      "ma5": 89.34,
+      "ma20": 91.44,
+      "ma60": 99.91,
+      "rsi14": 44.96,
+      "macd_hist": 0.25,
+      "vol_ratio": 0.5,
+      "score": -1,
       "trend_label": "盤整 / 中性",
       "signals": [
-        "股價位於月線（MA20）之下，中期偏弱",
-        "RSI(14) = 43.9，處於中性區間",
+        "均線呈空頭排列（股價 < MA5 < MA20 < MA60）",
+        "RSI(14) = 45.0，處於中性區間",
         "MACD 位於零軸上方，多方動能延續"
       ],
       "prediction": {
         "horizon_days": 5,
         "direction": "看漲",
-        "prob_up": 57.4,
-        "val_accuracy": 48.2,
-        "train_samples": 421
+        "prob_up": 58.6,
+        "val_accuracy": 50.6,
+        "train_samples": 422
       },
       "series": [
-        {
-          "date": "2026-07-01",
-          "close": 108.69,
-          "open": 109.14,
-          "high": 109.28,
-          "low": 107.94,
-          "volume": 72216950,
-          "ma5": 105.74,
-          "ma20": 104.82,
-          "ma60": 95.99,
-          "rsi14": 61.03,
-          "macd": 2.39,
-          "macd_signal": 2.67,
-          "macd_hist": -0.28,
-          "bb_upper": 111.15,
-          "bb_lower": 98.49
-        },
         {
           "date": "2026-07-02",
           "close": 108.14,
@@ -6196,21 +6179,38 @@
           "bb_lower": 83.62
         },
         {
+          "date": "2026-12-23",
+          "close": 87.05,
+          "open": 89.95,
+          "high": 90.2,
+          "low": 87.05,
+          "volume": 166813952,
+          "ma5": 88.79,
+          "ma20": 91.5,
+          "ma60": 100.29,
+          "rsi14": 40.76,
+          "macd": -2.63,
+          "macd_signal": -2.78,
+          "macd_hist": 0.15,
+          "bb_upper": 99.88,
+          "bb_lower": 83.11
+        },
+        {
           "date": "2026-12-24",
           "close": 89.25,
           "open": 88.7,
           "high": 89.7,
           "low": 88.2,
           "volume": 74884759,
-          "ma5": 89.23,
-          "ma20": 91.61,
-          "ma60": 100.33,
-          "rsi14": 43.87,
+          "ma5": 89.34,
+          "ma20": 91.44,
+          "ma60": 99.91,
+          "rsi14": 44.96,
           "macd": -2.46,
-          "macd_signal": -2.74,
-          "macd_hist": 0.29,
-          "bb_upper": 99.8,
-          "bb_lower": 83.41
+          "macd_signal": -2.71,
+          "macd_hist": 0.25,
+          "bb_upper": 99.87,
+          "bb_lower": 83.02
         }
       ]
     }
