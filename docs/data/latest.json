@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 12:46:31 CST",
+  "updated_at": "2026-12-26 12:48:02 CST",
   "stocks": {
     "2330.TW": {
       "ticker": "2330.TW",
@@ -45,7 +45,7 @@
           {
             "label": "3年",
             "samples": 720,
-            "accuracy": 46.7
+            "accuracy": 47.1
           },
           {
             "label": "5年",
@@ -56,15 +56,15 @@
       },
       "news": {
         "ticker": "2330.TW",
-        "fetched_at": "2026-12-26 12:46:06 CST",
+        "fetched_at": "2026-12-26 12:47:48 CST",
         "article_count": 12,
         "bull_count": 2,
         "neutral_count": 7,
         "bear_count": 3,
-        "sentiment_score": -10.4,
-        "component_score": -0.26,
+        "sentiment_score": -11.3,
+        "component_score": -0.28,
         "sentiment_label": "中性",
-        "summary": "近期共分析 12 則相關新聞：利多 2 則 / 中性 7 則 / 利空 3 則，加權情緒分數 -10.4（中性）。",
+        "summary": "近期共分析 12 則相關新聞：利多 2 則 / 中性 7 則 / 利空 3 則，加權情緒分數 -11.3（中性）。",
         "articles": [
           {
             "title": "台積電法說會1/14下午2點！聽之前先記「4個數字」",
@@ -155,15 +155,15 @@
             "keywords": []
           },
           {
-            "title": "【台積電法說】台積電財測狂衝1.24兆，概念股誰先點火？-莫紹晉",
+            "title": "【美股快訊】美中貿易休戰延長半年！台積電、特斯拉、英特爾誰更受惠？-莫紹晉",
             "source": "CMoney投資網誌",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaHl3QlZRVXBWTG1KdzRuRjNuOS1odTd0N0ZqWFNxdVQ3dzJfNDlRb05DZ1I1LUxuZE5WSjUzLTRUcTJTZEVtSzlyb19mYkZqZ2V1RVQ4bExLejdvV3R0Y00tZzI0UzVkTHVsV1gtVGRYNmVJRkpGQ1Mwc1owSVMtQmJZV3B2ZTViSkZQZG5feDVqSVVwVlhCRWZyQmpiaVVUcUZKcS1TczR0NnBRU1VNT3ZSWXVXdklRbnY0aQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ybHVOLW1NdFdiQjNYMEg0U0hYWDlwMjJXUjZxR2dmZWNyN3BkVl9Ic0dlck1YaVRXcFc2WjJJWGNac1BzaHFNbF9FcXlDX2NVUGQ2QmIxSEJpaWZpUHphaVhtZ1JyM011UHI5WXRXaHN4MkdkRjkxd1FHOA?oc=5",
             "published_at": "2026-12-24 13:41",
             "date": "2026-12-24",
             "sentiment_label": "利多",
-            "sentiment_score": 0.56,
+            "sentiment_score": 0.44,
             "keywords": [
-              "點火"
+              "受惠"
             ]
           },
           {
@@ -205,11 +205,11 @@
         "fetch_errors": []
       },
       "composite": {
-        "total_score": -10.6,
+        "total_score": -10.8,
         "label": "中性偏空",
         "breakdown": {
           "technical": -12.5,
-          "news": -2.6,
+          "news": -2.8,
           "ml": 4.5
         },
         "weights": {
@@ -736,7 +736,7 @@
           "high": 2404.93,
           "low": 2375.12,
           "volume": 12531972,
-          "ma5": 2393.01,
+          "ma5": 2393.0,
           "ma20": 2349.03,
           "ma60": 2357.62,
           "rsi14": 52.24,
@@ -834,7 +834,7 @@
         {
           "date": "2026-08-25",
           "close": 2385.05,
-          "open": 2340.34,
+          "open": 2340.33,
           "high": 2385.05,
           "low": 2335.37,
           "volume": 12843032,
@@ -999,7 +999,7 @@
           "macd_signal": 9.44,
           "macd_hist": 3.19,
           "bb_upper": 2438.05,
-          "bb_lower": 2338.51
+          "bb_lower": 2338.52
         },
         {
           "date": "2026-09-08",
@@ -1083,7 +1083,7 @@
           "macd": 11.3,
           "macd_signal": 13.68,
           "macd_hist": -2.39,
-          "bb_upper": 2460.68,
+          "bb_upper": 2460.67,
           "bb_lower": 2329.31
         },
         {
@@ -2305,18 +2305,18 @@
           {
             "label": "3年",
             "samples": 720,
-            "accuracy": 49.6
+            "accuracy": 50.0
           },
           {
             "label": "5年",
             "samples": 1200,
-            "accuracy": 47.4
+            "accuracy": 48.4
           }
         ]
       },
       "news": {
         "ticker": "2454.TW",
-        "fetched_at": "2026-12-26 12:46:18 CST",
+        "fetched_at": "2026-12-26 12:47:55 CST",
         "article_count": 12,
         "bull_count": 6,
         "neutral_count": 6,
@@ -4580,7 +4580,7 @@
       },
       "news": {
         "ticker": "0050.TW",
-        "fetched_at": "2026-12-26 12:46:31 CST",
+        "fetched_at": "2026-12-26 12:48:01 CST",
         "article_count": 12,
         "bull_count": 3,
         "neutral_count": 6,
