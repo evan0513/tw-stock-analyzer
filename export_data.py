@@ -9,17 +9,20 @@ from indicators import (
     summarize_technical_signals,
 )
 from predictor import predict_trend
+from news_sentiment import fetch_stock_news, compute_composite_evaluation
 
 TW_TZ = timezone(timedelta(hours=8))
 
 
-def build_payload(history_days: int = 120) -> dict:
+def build_payload(history_days: int = 120, fetch_period: str = "6y") -> dict:
     stocks_data = {}
     for ticker, name in STOCKS.items():
-        raw_df = fetch_stock_data(ticker, period="2y")
+        raw_df = fetch_stock_data(ticker, period=fetch_period)
         df = add_technical_indicators(raw_df)
         tech = summarize_technical_signals(df)
-        pred = predict_trend(df, horizon=5)
+        pred = predict_trend(df, horizon=5, auto_select_window=True)
+        news = fetch_stock_news(ticker, max_articles=12, days_window=14)
+        composite = compute_composite_evaluation(tech["score"], news, pred)
 
         recent = df.tail(history_days)
         series = []
@@ -71,7 +74,13 @@ def build_payload(history_days: int = 120) -> dict:
                 "prob_up": round(pred["prob_up"] * 100, 1),
                 "val_accuracy": round(pred["val_accuracy"] * 100, 1),
                 "train_samples": pred["train_samples"],
+                "selected_window": pred["selected_window"],
+                "total_available_samples": pred["total_available_samples"],
+                "base_up_rate": pred["base_up_rate"],
+                "window_comparison": pred["window_comparison"],
             },
+            "news": news,
+            "composite": composite,
             "series": series,
         }
 
@@ -84,10 +93,10 @@ def build_payload(history_days: int = 120) -> dict:
 def main() -> None:
     out_dir = Path(__file__).parent / "docs" / "data"
     out_dir.mkdir(parents=True, exist_ok=True)
-    payload = build_payload(history_days=120)
+    payload = build_payload(history_days=120, fetch_period="6y")
     out_path = out_dir / "latest.json"
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"已輸出分析數據至 {out_path}")
+    print(f"已輸出分析數據（含新聞情緒與綜合評估）至 {out_path}")
 
 
 if __name__ == "__main__":

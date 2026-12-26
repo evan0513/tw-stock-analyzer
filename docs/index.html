@@ -115,6 +115,21 @@
       </div>
     </section>
 
+    <!-- Composite Evaluation Banner -->
+    <section id="composite-section" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-sm font-semibold text-[var(--foreground)]">綜合多空評估（技術面 + 新聞情緒 + 機器學習）</h2>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">權重配置：技術面 50% / 新聞情緒 25% / ML 趨勢模型 25%</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <span id="comp-score" class="text-lg font-semibold font-mono tabular-nums text-[var(--foreground)]">--</span>
+          <span id="comp-badge" class="text-xs px-2.5 py-0.5 rounded-full border font-medium">--</span>
+        </div>
+      </div>
+      <div id="comp-breakdown" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-xs"></div>
+    </section>
+
     <!-- Analysis & ML Prediction Details -->
     <section class="grid grid-cols-1 lg:grid-cols-2 gap-4">
       <!-- Technical Summary -->
@@ -150,25 +165,51 @@
           </div>
         </div>
 
-        <div class="grid grid-cols-2 gap-3 text-xs pt-1">
-          <div class="rounded-lg border border-[var(--border)] bg-[var(--content)] p-3">
-            <div class="text-[var(--muted-foreground)]">時間序列測試準確率</div>
-            <div id="ml-acc" class="text-lg font-semibold font-mono tabular-nums mt-0.5 text-[var(--foreground)]">--%</div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs pt-1">
+          <div class="rounded-lg border border-[var(--border)] bg-[var(--content)] p-2.5">
+            <div class="text-[var(--muted-foreground)]">滾動測試準確率</div>
+            <div id="ml-acc" class="text-base font-semibold font-mono tabular-nums mt-0.5 text-[var(--foreground)]">--%</div>
           </div>
-          <div class="rounded-lg border border-[var(--border)] bg-[var(--content)] p-3">
-            <div class="text-[var(--muted-foreground)]">模型訓練樣本數</div>
-            <div id="ml-samples" class="text-lg font-semibold font-mono tabular-nums mt-0.5 text-[var(--foreground)]">-- 筆</div>
+          <div class="rounded-lg border border-[var(--border)] bg-[var(--content)] p-2.5">
+            <div class="text-[var(--muted-foreground)]">自動選用樣本</div>
+            <div id="ml-samples" class="text-base font-semibold font-mono tabular-nums mt-0.5 text-[var(--foreground)]">-- 筆</div>
+          </div>
+          <div class="rounded-lg border border-[var(--border)] bg-[var(--content)] p-2.5 col-span-2 sm:col-span-1">
+            <div class="text-[var(--muted-foreground)]">近1年上漲基準</div>
+            <div id="ml-base-rate" class="text-base font-semibold font-mono tabular-nums mt-0.5 text-[var(--foreground)]">--%</div>
           </div>
         </div>
 
+        <div id="window-comparison-wrap" class="space-y-1.5 pt-1 hidden">
+          <div class="text-xs font-medium text-[var(--foreground)]">訓練視窗滾動驗證比較（近 1 年樣本外資料）</div>
+          <div id="window-comparison" class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs"></div>
+        </div>
+
         <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
-          模型依時間順序切分前 80% 資料訓練、後 20% 驗證（避免未來資料洩漏）。短線股價受市場雜訊影響大，請搭配基本面與風險控管綜合判斷。
+          每次更新會以時間序列滾動視窗比較 1 / 2 / 3 / 5 年樣本數的樣本外表現並自動選取最佳視窗（避免未來資料洩漏）。短線股價雜訊高，請搭配新聞、基本面與風險控管判斷。
         </p>
       </div>
     </section>
 
+    <!-- News Sentiment Panel -->
+    <section id="news-section" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-sm font-semibold text-[var(--foreground)]">最新相關新聞與情緒分析（自動爬蟲）</h2>
+          <p id="news-summary" class="text-xs text-[var(--muted-foreground)] mt-0.5">--</p>
+        </div>
+        <div class="flex items-center gap-2 text-xs">
+          <span id="news-score-text" class="font-mono tabular-nums font-semibold text-[var(--foreground)]">--</span>
+          <span id="news-badge" class="px-2.5 py-0.5 rounded-full border font-medium">--</span>
+        </div>
+      </div>
+
+      <div id="news-counts" class="grid grid-cols-3 gap-2 text-xs"></div>
+      <div id="news-list" class="divide-y divide-[var(--border)]"></div>
+    </section>
+
     <footer class="text-xs text-[var(--muted-foreground)] text-center pt-2 border-t border-[var(--border)]">
-      免責聲明：本儀表板僅供技術分析與數據研究參考，不構成任何投資建議。資料來源：Yahoo Finance。
+      免責聲明：本儀表板僅供技術分析、新聞情緒與數據研究參考，不構成任何投資建議。資料來源：Yahoo Finance / Google News RSS。
     </footer>
   </div>
 
@@ -226,6 +267,15 @@
       return s.slice(Math.max(0, s.length - state.range));
     }
 
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
     function renderOverviewCards() {
       const container = document.getElementById('overview-cards');
       container.innerHTML = '';
@@ -234,6 +284,10 @@
         const isUp = stk.change >= 0;
         const arrow = isUp ? '▲' : '▼';
         const changeColor = isUp ? 'text-[var(--error)]' : 'text-[var(--success)]';
+        const topBadge = stk.composite ? stk.composite.label : stk.trend_label;
+        const newsLine = stk.news
+          ? `新聞：${stk.news.sentiment_label} (${stk.news.sentiment_score >= 0 ? '+' : ''}${stk.news.sentiment_score.toFixed(0)})`
+          : '';
         const card = document.createElement('button');
         card.className = `text-left rounded-xl p-3.5 border transition-colors bg-[var(--card)] ${
           active
@@ -243,11 +297,11 @@
         card.innerHTML = `
           <div class="flex items-center justify-between gap-2">
             <div>
-              <div class="text-sm font-semibold text-[var(--foreground)]">${stk.name}</div>
-              <div class="text-xs font-mono text-[var(--muted-foreground)]">${stk.ticker} · ${stk.date}</div>
+              <div class="text-sm font-semibold text-[var(--foreground)]">${escapeHtml(stk.name)}</div>
+              <div class="text-xs font-mono text-[var(--muted-foreground)]">${escapeHtml(stk.ticker)} · ${escapeHtml(stk.date)}</div>
             </div>
-            <span class="text-xs px-2 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">
-              ${stk.trend_label}
+            <span class="text-xs px-2 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)] whitespace-nowrap">
+              ${escapeHtml(topBadge)}
             </span>
           </div>
           <div class="mt-3 flex items-baseline justify-between gap-2">
@@ -256,9 +310,9 @@
               ${arrow} ${Math.abs(stk.change).toFixed(2)} (${isUp ? '+' : ''}${stk.change_pct.toFixed(2)}%)
             </span>
           </div>
-          <div class="mt-1.5 text-xs text-[var(--muted-foreground)] flex items-center justify-between">
-            <span>5日模型：${stk.prediction.direction}</span>
-            <span class="font-mono tabular-nums">上漲 ${stk.prediction.prob_up.toFixed(1)}%</span>
+          <div class="mt-1.5 text-xs text-[var(--muted-foreground)] flex items-center justify-between gap-2">
+            <span>5日模型：${escapeHtml(stk.prediction.direction)} (${stk.prediction.prob_up.toFixed(1)}%)</span>
+            <span class="font-mono tabular-nums whitespace-nowrap">${escapeHtml(newsLine)}</span>
           </div>
         `;
         card.onclick = () => {
@@ -354,6 +408,48 @@
       const stk = getActiveStock();
       document.getElementById('updated-at').textContent = state.data.updated_at;
 
+      // Composite evaluation
+      const comp = stk.composite;
+      if (comp) {
+        const compScoreEl = document.getElementById('comp-score');
+        const compBadgeEl = document.getElementById('comp-badge');
+        const isPos = comp.total_score > 0;
+        const isNeg = comp.total_score < 0;
+        compScoreEl.textContent = `${isPos ? '+' : ''}${comp.total_score.toFixed(1)} 分`;
+        compBadgeEl.textContent = comp.label;
+        compBadgeEl.className = `text-xs px-2.5 py-0.5 rounded-full border font-medium ${
+          isPos && comp.total_score >= 6
+            ? 'border-[var(--error)] text-[var(--error)]'
+            : isNeg && comp.total_score <= -6
+              ? 'border-[var(--success)] text-[var(--success)]'
+              : 'border-[var(--border)] text-[var(--foreground)] bg-[var(--secondary)]'
+        }`;
+
+        const bd = comp.breakdown;
+        const parts = [
+          { label: '技術面貢獻 (權重 50%)', val: bd.technical, max: 50 },
+          { label: '新聞情緒貢獻 (權重 25%)', val: bd.news, max: 25 },
+          { label: 'ML 模型貢獻 (權重 25%)', val: bd.ml, max: 25 },
+        ];
+        document.getElementById('comp-breakdown').innerHTML = parts
+          .map((p) => {
+            const pct = Math.min(100, Math.abs(p.val / p.max) * 100);
+            const col = p.val > 0 ? 'var(--error)' : p.val < 0 ? 'var(--success)' : 'var(--muted-foreground)';
+            return `
+              <div class="rounded-lg border border-[var(--border)] bg-[var(--content)] p-2.5 space-y-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[var(--muted-foreground)]">${p.label}</span>
+                  <span class="font-mono tabular-nums font-semibold text-[var(--foreground)]">${p.val >= 0 ? '+' : ''}${p.val.toFixed(1)}</span>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-[var(--secondary)] overflow-hidden">
+                  <div class="h-full rounded-full" style="width:${pct.toFixed(0)}%; background-color:${col};"></div>
+                </div>
+              </div>
+            `;
+          })
+          .join('');
+      }
+
       const techBadge = document.getElementById('tech-badge');
       techBadge.textContent = `${stk.trend_label}（評分 ${stk.score >= 0 ? '+' : ''}${stk.score}）`;
       techBadge.className = 'text-xs px-2.5 py-0.5 rounded-full border font-medium border-[var(--border)] text-[var(--foreground)] bg-[var(--secondary)]';
@@ -377,7 +473,7 @@
         .join('');
 
       document.getElementById('signal-list').innerHTML = stk.signals
-        .map((sig) => `<li class="flex items-start gap-2"><span class="text-[var(--primary)]">•</span><span>${sig}</span></li>`)
+        .map((sig) => `<li class="flex items-start gap-2"><span class="text-[var(--primary)]">•</span><span>${escapeHtml(sig)}</span></li>`)
         .join('');
 
       const pred = stk.prediction;
@@ -396,7 +492,108 @@
       bar.style.width = `${pred.prob_up}%`;
       bar.style.backgroundColor = bull ? 'var(--error)' : 'var(--success)';
       document.getElementById('ml-acc').textContent = `${pred.val_accuracy.toFixed(1)}%`;
-      document.getElementById('ml-samples').textContent = `${pred.train_samples} 筆`;
+      const winLabel = pred.selected_window ? `${pred.selected_window} / ` : '';
+      document.getElementById('ml-samples').textContent = `${winLabel}${pred.train_samples} 筆`;
+      document.getElementById('ml-base-rate').textContent =
+        pred.base_up_rate !== undefined ? `${pred.base_up_rate.toFixed(1)}%` : '--%';
+
+      // Window comparison
+      const winWrap = document.getElementById('window-comparison-wrap');
+      const winBox = document.getElementById('window-comparison');
+      if (Array.isArray(pred.window_comparison) && pred.window_comparison.length > 0) {
+        winWrap.classList.remove('hidden');
+        winBox.innerHTML = pred.window_comparison
+          .map((w) => {
+            const isSelected = w.label === pred.selected_window;
+            return `
+              <div class="rounded-lg border p-2 ${
+                isSelected
+                  ? 'border-[var(--primary)] bg-[var(--secondary)]'
+                  : 'border-[var(--border)] bg-[var(--content)]'
+              }">
+                <div class="flex items-center justify-between text-[var(--muted-foreground)]">
+                  <span>${escapeHtml(w.label)}</span>
+                  ${isSelected ? '<span class="text-[var(--primary)] font-medium">選用</span>' : ''}
+                </div>
+                <div class="font-mono tabular-nums font-semibold text-sm text-[var(--foreground)] mt-0.5">${w.accuracy.toFixed(1)}%</div>
+                <div class="font-mono text-[var(--muted-foreground)]">${w.samples} 筆</div>
+              </div>
+            `;
+          })
+          .join('');
+      } else {
+        winWrap.classList.add('hidden');
+      }
+
+      // News sentiment panel
+      const news = stk.news;
+      if (news) {
+        document.getElementById('news-summary').textContent = news.summary;
+        document.getElementById('news-score-text').textContent =
+          `情緒分數 ${news.sentiment_score >= 0 ? '+' : ''}${news.sentiment_score.toFixed(1)}`;
+        const nBadge = document.getElementById('news-badge');
+        nBadge.textContent = news.sentiment_label;
+        nBadge.className = `px-2.5 py-0.5 rounded-full border font-medium ${
+          news.sentiment_label === '偏多'
+            ? 'border-[var(--error)] text-[var(--error)]'
+            : news.sentiment_label === '偏空'
+              ? 'border-[var(--success)] text-[var(--success)]'
+              : 'border-[var(--border)] text-[var(--foreground)] bg-[var(--secondary)]'
+        }`;
+
+        document.getElementById('news-counts').innerHTML = `
+          <div class="rounded-lg border border-[var(--border)] bg-[var(--content)] px-3 py-2 flex items-center justify-between">
+            <span class="text-[var(--muted-foreground)]">利多新聞</span>
+            <span class="font-mono tabular-nums font-semibold text-[var(--error)]">${news.bull_count} 則</span>
+          </div>
+          <div class="rounded-lg border border-[var(--border)] bg-[var(--content)] px-3 py-2 flex items-center justify-between">
+            <span class="text-[var(--muted-foreground)]">中性新聞</span>
+            <span class="font-mono tabular-nums font-semibold text-[var(--foreground)]">${news.neutral_count} 則</span>
+          </div>
+          <div class="rounded-lg border border-[var(--border)] bg-[var(--content)] px-3 py-2 flex items-center justify-between">
+            <span class="text-[var(--muted-foreground)]">利空新聞</span>
+            <span class="font-mono tabular-nums font-semibold text-[var(--success)]">${news.bear_count} 則</span>
+          </div>
+        `;
+
+        const listEl = document.getElementById('news-list');
+        if (!news.articles || news.articles.length === 0) {
+          listEl.innerHTML = '<div class="py-4 text-xs text-[var(--muted-foreground)] text-center">目前暫無可顯示的近期相關新聞。</div>';
+        } else {
+          listEl.innerHTML = news.articles
+            .map((a) => {
+              const sClass =
+                a.sentiment_label === '利多'
+                  ? 'border-[var(--error)] text-[var(--error)]'
+                  : a.sentiment_label === '利空'
+                    ? 'border-[var(--success)] text-[var(--success)]'
+                    : 'border-[var(--border)] text-[var(--muted-foreground)]';
+              const kwHtml = (a.keywords || [])
+                .map((k) => `<span class="px-1.5 py-0.5 rounded bg-[var(--secondary)] text-[var(--muted-foreground)]">${escapeHtml(k)}</span>`)
+                .join('');
+              const safeUrl = /^https?:\/\//i.test(a.link || '') ? a.link : '#';
+              return `
+                <a href="${escapeHtml(safeUrl)}" target="_blank" rel="noopener noreferrer"
+                   class="block py-3 hover:bg-[var(--content)] rounded-lg px-2 -mx-2 transition-colors">
+                  <div class="flex flex-wrap items-start justify-between gap-2">
+                    <div class="text-xs sm:text-sm font-medium text-[var(--foreground)] leading-snug flex-1 min-w-[200px]">
+                      ${escapeHtml(a.title)}
+                    </div>
+                    <span class="text-xs px-2 py-0.5 rounded-full border font-mono tabular-nums whitespace-nowrap ${sClass}">
+                      ${escapeHtml(a.sentiment_label)} ${a.sentiment_score >= 0 ? '+' : ''}${Number(a.sentiment_score).toFixed(2)}
+                    </span>
+                  </div>
+                  <div class="mt-1.5 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-[var(--muted-foreground)]">
+                    <span class="font-mono tabular-nums">${escapeHtml(a.published_at || a.date)}</span>
+                    <span>${escapeHtml(a.source)}</span>
+                    ${kwHtml ? `<span class="inline-flex flex-wrap gap-1">${kwHtml}</span>` : ''}
+                  </div>
+                </a>
+              `;
+            })
+            .join('');
+        }
+      }
     }
 
     function setupCanvas(canvas) {

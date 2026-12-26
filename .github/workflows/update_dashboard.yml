@@ -2,8 +2,8 @@ name: Update TW Stock Dashboard
 
 on:
   schedule:
-    # 每個交易日台灣時間 14:30（UTC 06:30）自動更新
-    - cron: '30 6 * * 1-5'
+    # 每個交易日台灣時間 14:17（UTC 06:17），避開整點／半點熱門時段以減少排程延遲
+    - cron: '17 6 * * 1-5'
   workflow_dispatch:
 
 permissions:
