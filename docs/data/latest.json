@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-28 20:05:17 CST",
+  "updated_at": "2026-12-29 00:48:17 CST",
   "stocks": {
     "2330.TW": {
       "ticker": "2330.TW",
       "name": "台積電 (TSMC)",
-      "date": "2026-12-28",
+      "date": "2026-12-24",
       "close": 2120.0,
-      "prev_close": 2120.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "ma5": 2129.0,
-      "ma20": 2141.31,
-      "ma60": 2268.12,
+      "prev_close": 2065.0,
+      "change": 55.0,
+      "change_pct": 2.66,
+      "ma5": 2130.0,
+      "ma20": 2143.95,
+      "ma60": 2273.98,
       "rsi14": 47.68,
-      "macd_hist": 9.1,
-      "vol_ratio": 0.61,
+      "macd_hist": 8.31,
+      "vol_ratio": 0.44,
       "score": -1,
       "trend_label": "盤整 / 中性",
       "signals": [
@@ -25,47 +25,57 @@
       "prediction": {
         "horizon_days": 5,
         "direction": "看漲",
-        "prob_up": 50.3,
-        "val_accuracy": 54.2,
+        "prob_up": 59.1,
+        "val_accuracy": 53.3,
         "train_samples": 240,
         "selected_window": "1年",
-        "total_available_samples": 1391,
-        "base_up_rate": 55.8,
+        "total_available_samples": 1390,
+        "base_up_rate": 56.2,
         "window_comparison": [
           {
             "label": "1年",
             "samples": 240,
-            "accuracy": 54.2
+            "accuracy": 53.3
           },
           {
             "label": "2年",
             "samples": 480,
-            "accuracy": 49.2
+            "accuracy": 52.1
           },
           {
             "label": "3年",
             "samples": 720,
-            "accuracy": 45.4
+            "accuracy": 47.1
           },
           {
             "label": "5年",
             "samples": 1200,
-            "accuracy": 47.6
+            "accuracy": 47.9
           }
         ]
       },
       "news": {
         "ticker": "2330.TW",
-        "fetched_at": "2026-12-28 20:05:01 CST",
+        "fetched_at": "2026-12-29 00:48:00 CST",
         "article_count": 12,
         "bull_count": 2,
-        "neutral_count": 9,
-        "bear_count": 1,
-        "sentiment_score": 0.0,
-        "component_score": 0.0,
+        "neutral_count": 8,
+        "bear_count": 2,
+        "sentiment_score": -3.3,
+        "component_score": -0.08,
         "sentiment_label": "中性",
-        "summary": "近期共分析 12 則相關新聞：利多 2 則 / 中性 9 則 / 利空 1 則，加權情緒分數 +0.0（中性）。",
+        "summary": "近期共分析 12 則相關新聞：利多 2 則 / 中性 8 則 / 利空 2 則，加權情緒分數 -3.3（中性）。",
         "articles": [
+          {
+            "title": "台積電 vs 0052：2027年選單股還是ETF更合適？",
+            "source": "TOP1markets",
+            "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTjgzUVprYVBvdlIwNmhXM2lrRVNMbTZnNlZuWXQ5eTg3UTRGa05BQThtTEtEQnF4UU5LMmtWOEtnRHV2UjN6X1NjbGJNX1EzUW9aYXZsQXlhUnRnLThXbjN6MFl4cVU1aXUyMDRRYm4zYmhfX0V0WlFLU0FkOXlaeWRwN3M?oc=5",
+            "published_at": "2026-12-28 16:30",
+            "date": "2026-12-28",
+            "sentiment_label": "中性",
+            "sentiment_score": 0.0,
+            "keywords": []
+          },
           {
             "title": "CES 2027 概念股有哪些？六大核心賽道一次看，台積電、鴻海等台美股名單全解析｜股市話題｜豐雲學堂2026 年 12 月",
             "source": "永豐金證券",
@@ -91,6 +101,18 @@
             ]
           },
           {
+            "title": "【即時新聞】台積電盤中上漲10元力撐大盤，美晶片法案將於1月2日生效影響受矚",
+            "source": "CMoney投資網誌",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWlM5THVHYmFFeWQ2VjRTNzRUYjhaQlVSbWc4cHFIUHRrXzdLLUdVcFhQWjdrUGdRb2Zic2RNZEFCaHRyWTlPdDA4OGIzZ0JxbnFzem5KdE95RzIzc0lOMGZULVZVUlQzakdMNFNqbDRFNWxHWWNrR0xuMFh0aGczc2c0NW1LNW1YbFJ5dkdxYW4?oc=5",
+            "published_at": "2026-12-28 14:46",
+            "date": "2026-12-28",
+            "sentiment_label": "利多",
+            "sentiment_score": 0.44,
+            "keywords": [
+              "上漲"
+            ]
+          },
+          {
             "title": "美國晶片法案如何影響台積電（2330）和創意（3443）？中國反制會拖慢設備交貨嗎？",
             "source": "口袋證券",
             "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LY2dWLUxzLVJ1TWo3aVJwdm5vVFBxT1c0WHpfVUlsYjJCMGg3TU5GMlZSX0FZd2lJRTVFOW1qM09WUF93bUFHZngtTGhxY3cxNzV1NUg5TFpCclVTRnJOYXVkenY0UQ?oc=5",
@@ -99,6 +121,18 @@
             "sentiment_label": "中性",
             "sentiment_score": 0.0,
             "keywords": []
+          },
+          {
+            "title": "【即時新聞】台積電受美中晶片戰升溫影響，盤中下跌25元暫報2095元！",
+            "source": "CMoney投資網誌",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnFmVDRpRjNuNGZYejEyZm40d2s2UmxCOUV4bnc5Q3YwRFVtQWxjWFpsWmExMDJYUVUxa0R3Rll0YkxQWERNMTBvamd0c01nMHhmNHNvc0lVTWhXSUtTRjdqU2NTbnE0NkduTXBhZEZ2YUMxejFiMU12aDZ2QXl2XzZhQkYzX1k4UW02dXE1enc?oc=5",
+            "published_at": "2026-12-28 13:44",
+            "date": "2026-12-28",
+            "sentiment_label": "利空",
+            "sentiment_score": -0.44,
+            "keywords": [
+              "下跌"
+            ]
           },
           {
             "title": "台積電1/14日法說登場！先進製程產能塞爆 報價傳上漲最高1成",
@@ -136,6 +170,16 @@
             "keywords": []
           },
           {
+            "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、0056 元大高股息、00631L 元大台灣50正2、009816 凱基台灣TOP50、2330 台積電 (1020)｜豐雲學堂2026 年 12 月",
+            "source": "永豐金證券",
+            "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxPby13U284WGdmcUNsVmI2LTFFRmp4M0ZDeGh0Zlh3M0U4cDgtMHlVeEliUm5meEt1Q3Uxckk0MlJ3ejMxSUdNMC0zUnJ5SWRzN0JfeEtlVHZwY0JsNlRlLTRKV2tsYTlOaXA5ODlwbjh3bUhhTkZwaUhlN0l3RzNibGdRQ0xWOFJEWDRsdEJmR191OHkzdUUxQkNRaUgwcXdrU1EzM2pId1hWSUdHZ1VEYUNHSWJSTFJmQllfRXpQSGVHVlFoODlhUnBCTEl2cmxGVGtac3MzRFcwX08tVmdXVFh2em1ESHcyaWJtYldLdmJZQkpPNU41WlphSzA4QmgtS1ZjaFN4cjZjODAtNll2QURvZHpSalkwNk9UZDROOTUxREIyVUZxVzg1czlDOEtLYWpKTkZCT2dObUxUczFJYXhiRTJIQnRaZjUxTU9ZUWcyaFRMT1ZmdklSYl9PZ0JoS0E2QzkzT09XaE93NW5jQTAzcXotVUt5VDdMMUJvTTBWU1BWLXRMNnkzOGc0WG0wUW5IODBfU0FwY2FRSDNFQkhCY1BSaGdYSTkyV2VNWWdTcXVMUzU1TXNwZkprSUZYeVlKTldTVmtsX3RZN3FLbTRVbTdXUThLTGRPT1VHV2l2LS02ZzRjR3JCS2N2RzVBc1o1NXFpMGlvR3Nsbm9zT0dzQWJCYjlvR0lOQ3RvY3Y2UV9sSGZLbHpTVlI2MHVidS1vMW4zU1F2dmwxT01Fb1VFQ0NxcHkwUE1DVHJnc2I1TXlacklUdkFVRjVGb3pQSEZiN3VNY2laLVhpSEE?oc=5",
+            "published_at": "2026-12-27 14:57",
+            "date": "2026-12-27",
+            "sentiment_label": "中性",
+            "sentiment_score": 0.0,
+            "keywords": []
+          },
+          {
             "title": "2027台股風向球　台積電法說預計1／14登場 | 財經 | CTWANT",
             "source": "CTWANT",
             "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tNllwUkpGOVBzZnU1NW5aYTlkVWpEX0pybmNjSHVtR2FsWE1nSndyOUdSY0JoM1ZTMXVFTlFsMkhoZlJLV2xUUnhFTzNjZ03SAVRBVV95cUxOZmNxNjFIUEMyenUzbWp6UFkxeHFXZll1N244Znk5dVhLeWFVcVA0Q1dSa0txMFlXTWFyQnNEdXlvRW5oVzFiRkdzc29xalJDZlR4QXk?oc=5",
@@ -158,59 +202,17 @@
               "買進",
               "重挫"
             ]
-          },
-          {
-            "title": "整理包／台積電供應鏈全解析！護國神山受惠股...先進製程 CoWoS、CoPoS 十大產業鏈一次看",
-            "source": "經濟日報",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZLVp5RjlPenFrcTRSSnFmem04R1h0SVZPSzhaVjdZVkJ1UG5WMWl5Tm5Gc2J6Wjlia0g0R3NQa2JkekdsUnRudWNwQWtHcGRpaDNleE5iNEJNc3o4?oc=5",
-            "published_at": "2026-12-26 16:00",
-            "date": "2026-12-26",
-            "sentiment_label": "利多",
-            "sentiment_score": 0.44,
-            "keywords": [
-              "受惠"
-            ]
-          },
-          {
-            "title": "2330 台積電 - 台積電法說會1／14登場Q4 EPS估衝30元3大焦點一次看- 股市爆料同學會",
-            "source": "CMoney",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNbG5KQTFCWk16dFJIZGhaMnRjOXRiRWVaY2RUd0Y0QktlbXVaTi0wcmdZRjNDTkhlNmtZQWRHUFJGY0YxVUx4eFBRX0VPSktkUTdoV05ZaEU?oc=5",
-            "published_at": "2026-12-26 11:42",
-            "date": "2026-12-26",
-            "sentiment_label": "中性",
-            "sentiment_score": 0.0,
-            "keywords": []
-          },
-          {
-            "title": "快訊／大盤迎轉機？　台積電Q3驚人營收曝",
-            "source": "三立新聞",
-            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8ySGh5dVlCbkw0eG43eWJ4ZldXMi1jOGhxVGlIUWg0Z3hvSDFma1hpdHVPMzlNRktxLWVyYl9ZYXlxVGYwd0hDbNIBTEFVX3lxTFB1NkNvN1kxZzl2cVN5WnBCRkJXd1M0VjRkbjIwX3RqNHhsTHc0bll0M1FLLVg0bVpkT0VsQlhlVkh6cHNXbEtEQTJEaXE?oc=5",
-            "published_at": "2026-12-26 10:08",
-            "date": "2026-12-26",
-            "sentiment_label": "中性",
-            "sentiment_score": 0.0,
-            "keywords": []
-          },
-          {
-            "title": "2330 台積電 - 台積電法說會1/14下午2點！聽之前先記「4個數字」 - 股市爆料同學會",
-            "source": "CMoney",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QMFlUaVpQeFMweWtEN1FmZUZOSmc0LUJ4dmtsdEhBRmMyeGdGRVNKcGM0WXRJX2g3LTY4RDk0SVFVNXNjODlmMDk0aE1zTlBBQWFGR2NZd1U?oc=5",
-            "published_at": "2026-12-25 14:24",
-            "date": "2026-12-25",
-            "sentiment_label": "中性",
-            "sentiment_score": 0.0,
-            "keywords": []
           }
         ],
         "fetch_errors": []
       },
       "composite": {
-        "total_score": -12.3,
+        "total_score": -8.8,
         "label": "中性偏空",
         "breakdown": {
           "technical": -12.5,
-          "news": 0.0,
-          "ml": 0.2
+          "news": -0.8,
+          "ml": 4.5
         },
         "weights": {
           "technical": 50,
@@ -219,6 +221,23 @@
         }
       },
       "series": [
+        {
+          "date": "2026-07-03",
+          "close": 2429.77,
+          "open": 2399.96,
+          "high": 2449.65,
+          "low": 2399.96,
+          "volume": 26489446,
+          "ma5": 2423.81,
+          "ma20": 2367.19,
+          "ma60": 2245.86,
+          "rsi14": 57.15,
+          "macd": 45.6,
+          "macd_signal": 45.22,
+          "macd_hist": 0.38,
+          "bb_upper": 2521.44,
+          "bb_lower": 2212.94
+        },
         {
           "date": "2026-07-06",
           "close": 2444.68,
@@ -2241,91 +2260,112 @@
           "macd_hist": 8.31,
           "bb_upper": 2336.26,
           "bb_lower": 1951.64
-        },
-        {
-          "date": "2026-12-28",
-          "close": 2120.0,
-          "open": 2100.0,
-          "high": 2135.0,
-          "low": 2090.0,
-          "volume": 18421774,
-          "ma5": 2129.0,
-          "ma20": 2141.31,
-          "ma60": 2268.12,
-          "rsi14": 47.68,
-          "macd": -31.45,
-          "macd_signal": -40.55,
-          "macd_hist": 9.1,
-          "bb_upper": 2333.4,
-          "bb_lower": 1949.21
         }
       ]
     },
     "2454.TW": {
       "ticker": "2454.TW",
       "name": "聯發科 (MediaTek)",
-      "date": "2026-12-28",
-      "close": 3475.0,
-      "prev_close": 3515.0,
-      "change": -40.0,
-      "change_pct": -1.14,
-      "ma5": 3612.0,
-      "ma20": 3696.25,
-      "ma60": 3955.17,
-      "rsi14": 43.78,
-      "macd_hist": -1.94,
-      "vol_ratio": 0.64,
-      "score": -4,
-      "trend_label": "偏空",
+      "date": "2026-12-24",
+      "close": 3515.0,
+      "prev_close": 3510.0,
+      "change": 5.0,
+      "change_pct": 0.14,
+      "ma5": 3643.0,
+      "ma20": 3706.5,
+      "ma60": 3979.25,
+      "rsi14": 44.72,
+      "macd_hist": 3.51,
+      "vol_ratio": 0.54,
+      "score": -1,
+      "trend_label": "盤整 / 中性",
       "signals": [
         "均線呈空頭排列（股價 < MA5 < MA20 < MA60）",
-        "RSI(14) = 43.8，處於中性區間",
-        "MACD 柱狀體由正翻負（死亡交叉訊號）"
+        "RSI(14) = 44.7，處於中性區間",
+        "MACD 位於零軸上方，多方動能延續"
       ],
       "prediction": {
         "horizon_days": 5,
-        "direction": "看漲",
-        "prob_up": 57.7,
-        "val_accuracy": 52.5,
-        "train_samples": 720,
-        "selected_window": "3年",
-        "total_available_samples": 1391,
-        "base_up_rate": 53.8,
+        "direction": "看跌",
+        "prob_up": 41.6,
+        "val_accuracy": 51.7,
+        "train_samples": 480,
+        "selected_window": "2年",
+        "total_available_samples": 1390,
+        "base_up_rate": 54.2,
         "window_comparison": [
           {
             "label": "1年",
             "samples": 240,
-            "accuracy": 50.8
+            "accuracy": 51.7
           },
           {
             "label": "2年",
             "samples": 480,
-            "accuracy": 50.4
+            "accuracy": 51.7
           },
           {
             "label": "3年",
             "samples": 720,
-            "accuracy": 52.5
+            "accuracy": 50.0
           },
           {
             "label": "5年",
             "samples": 1200,
-            "accuracy": 44.0
+            "accuracy": 44.7
           }
         ]
       },
       "news": {
         "ticker": "2454.TW",
-        "fetched_at": "2026-12-28 20:05:09 CST",
+        "fetched_at": "2026-12-29 00:48:08 CST",
         "article_count": 12,
-        "bull_count": 6,
-        "neutral_count": 6,
+        "bull_count": 7,
+        "neutral_count": 5,
         "bear_count": 0,
-        "sentiment_score": 37.8,
-        "component_score": 0.95,
+        "sentiment_score": 41.5,
+        "component_score": 1.04,
         "sentiment_label": "偏多",
-        "summary": "近期共分析 12 則相關新聞：利多 6 則 / 中性 6 則 / 利空 0 則，加權情緒分數 +37.8（偏多）。",
+        "summary": "近期共分析 12 則相關新聞：利多 7 則 / 中性 5 則 / 利空 0 則，加權情緒分數 +41.5（偏多）。",
         "articles": [
+          {
+            "title": "聯發科股價跌了這麼多，各大券商看好的未來，還在嗎？",
+            "source": "vocus.cc",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aemhsbndlSWh1R1dzR29pMDFNN0pScVA4c0tPWWp5TGFyNVpMSmlmLV9Sd1MycXpKMnpQenRhR190Vzc1a29TdDFMOUJCVWRwTzlxbVJtaU1FRF9GNEHSAWNBVV95cUxPYkE5YWlCajF5RnAyV085X1lrRE42Q1hsdzAtNlBOb2NzWklUMWc5c2JUMzdpMy1DMXAwbUVILU9BYlMwSnpUYnJWSm1xeVlXTV84OFVRclRwa05uQ0hvcnJkSHc?oc=5",
+            "published_at": "2026-12-28 21:00",
+            "date": "2026-12-28",
+            "sentiment_label": "利多",
+            "sentiment_score": 0.48,
+            "keywords": [
+              "看好"
+            ]
+          },
+          {
+            "title": "【即時新聞】聯發科12月以來股價跌幅達13%！IC設計族群走勢分歧",
+            "source": "CMoney投資網誌",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVERrZnNudkVFZktiWVZQZ1dZR0k3cHl1WWhVajdyYnpRU3FRT2ZLSUkzejdYREdpdzVlVWlvNkNSVUVxeXltSHRUaUtoOHFNT2lrVENmM3lqRmx2QXFfUi1HMVZnSU9SemliRTJDeUd6SUk0eGdaN0JVTUpUc3I3STBTd3RjVkppMUpkT2RxNlQ?oc=5",
+            "published_at": "2026-12-28 20:42",
+            "date": "2026-12-28",
+            "sentiment_label": "中性",
+            "sentiment_score": 0.0,
+            "keywords": []
+          },
+          {
+            "title": "聯發科逆襲、台積電失靈！AI大單點火股價 權王財報創高卻被倒貨",
+            "source": "聚財網",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iM3RPb3NyQ0ZnTm9OQXhtZzQ5MElCdHVTNF9PbU9CNWNEc1JOTG1RZW1RRm9nb2t1WTlkMWNVRVYzT0NZY0RpNlRMSU0?oc=5",
+            "published_at": "2026-12-28 19:18",
+            "date": "2026-12-28",
+            "sentiment_label": "利多",
+            "sentiment_score": 1.0,
+            "keywords": [
+              "創高",
+              "點火",
+              "大單",
+              "逆襲",
+              "倒貨"
+            ]
+          },
           {
             "title": "2330 台積電 - 2454聯發科營收增52%被低估？ - 股市爆料同學會",
             "source": "CMoney",
@@ -2346,22 +2386,6 @@
             "sentiment_score": 0.56,
             "keywords": [
               "發威"
-            ]
-          },
-          {
-            "title": "聯發科逆襲、台積電失靈！AI大單點火股價 權王財報創高卻被倒貨",
-            "source": "聚財網",
-            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iM3RPb3NyQ0ZnTm9OQXhtZzQ5MElCdHVTNF9PbU9CNWNEc1JOTG1RZW1RRm9nb2t1WTlkMWNVRVYzT0NZY0RpNlRMSU0?oc=5",
-            "published_at": "2026-12-26 20:45",
-            "date": "2026-12-26",
-            "sentiment_label": "利多",
-            "sentiment_score": 1.0,
-            "keywords": [
-              "創高",
-              "點火",
-              "大單",
-              "逆襲",
-              "倒貨"
             ]
           },
           {
@@ -2444,37 +2468,17 @@
               "爆發",
               "成長"
             ]
-          },
-          {
-            "title": "皇翔這次賠大了！賣「這2檔」認賠3.08億...又公告砸3.21億買聯發科 達人揭選股警訊",
-            "source": "Yahoo股市",
-            "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTldxR2tCaDNhbmN0QTQxZnVJS2gydTBwUndMNm14aXUxTGtWcGFKMnh5MDBEMjFCZzU3VFFHMVlHVFEwOExWZUhrZVFQSE9kQUJKVVVUT3JyLXRUbHdnMndxVzBiTWhycGFHa09Ja0dsMmp1QjdSR3RyNTBVLWY4R002bmo4OGV1Zi1yWlNOdi1INGc5amtEWUdZcjdMaDc2YVZvZUN5UHU5UzdMYkJlYXZuNUJHTjFJV29vdlFSRVdab09KM0NGVi12TzJpTWpmTXVKOVVlQ0Q4SzMwcHFuUXI3UGxQNTNVc0xyQXlxQXd3RmEtSE9hREVwZ3lkRVNKZFE?oc=5",
-            "published_at": "2026-12-24 10:40",
-            "date": "2026-12-24",
-            "sentiment_label": "中性",
-            "sentiment_score": 0.0,
-            "keywords": []
-          },
-          {
-            "title": "買營建股變「開代操帳戶」？皇翔賣聯發科、國巨認賠3.08億 吃掉前三季淨利近3成！達人揭選股1關鍵指標：賺再多也不碰",
-            "source": "旺得富理財網",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tNnpoY1hXZnFFNUVCQ3MzdGlUd1gyU2h1RjJOejAtZ0xic0NPbHc2ZkNieWFhbW1DQUt1NGw2Rm55TDVoTG5sVmhnMmVaZDR3OHRiMElBZ1JEU1V1a2dvckhnSnU2NjZ0NEE?oc=5",
-            "published_at": "2026-12-24 05:17",
-            "date": "2026-12-24",
-            "sentiment_label": "中性",
-            "sentiment_score": 0.0,
-            "keywords": []
           }
         ],
         "fetch_errors": []
       },
       "composite": {
-        "total_score": -36.7,
-        "label": "綜合偏空",
+        "total_score": -6.3,
+        "label": "中性偏空",
         "breakdown": {
-          "technical": -50.0,
-          "news": 9.4,
-          "ml": 3.8
+          "technical": -12.5,
+          "news": 10.4,
+          "ml": -4.2
         },
         "weights": {
           "technical": 50,
@@ -2483,6 +2487,23 @@
         }
       },
       "series": [
+        {
+          "date": "2026-07-03",
+          "close": 4170.08,
+          "open": 4135.29,
+          "high": 4204.88,
+          "low": 4095.53,
+          "volume": 11145005,
+          "ma5": 4181.02,
+          "ma20": 4257.06,
+          "ma60": 3483.93,
+          "rsi14": 51.4,
+          "macd": 97.26,
+          "macd_signal": 155.36,
+          "macd_hist": -58.1,
+          "bb_upper": 4643.5,
+          "bb_lower": 3870.63
+        },
         {
           "date": "2026-07-06",
           "close": 4100.5,
@@ -4505,23 +4526,6 @@
           "macd_hist": 3.51,
           "bb_upper": 4128.93,
           "bb_lower": 3284.07
-        },
-        {
-          "date": "2026-12-28",
-          "close": 3475.0,
-          "open": 3560.0,
-          "high": 3595.0,
-          "low": 3400.0,
-          "volume": 5640482,
-          "ma5": 3612.0,
-          "ma20": 3696.25,
-          "ma60": 3955.17,
-          "rsi14": 43.78,
-          "macd": -87.83,
-          "macd_signal": -85.89,
-          "macd_hist": -1.94,
-          "bb_upper": 4131.15,
-          "bb_lower": 3261.35
         }
       ]
     },
@@ -4580,16 +4584,26 @@
       },
       "news": {
         "ticker": "0050.TW",
-        "fetched_at": "2026-12-28 20:05:16 CST",
+        "fetched_at": "2026-12-29 00:48:16 CST",
         "article_count": 12,
-        "bull_count": 0,
-        "neutral_count": 11,
+        "bull_count": 1,
+        "neutral_count": 10,
         "bear_count": 1,
-        "sentiment_score": -4.8,
-        "component_score": -0.12,
+        "sentiment_score": 2.1,
+        "component_score": 0.05,
         "sentiment_label": "中性",
-        "summary": "近期共分析 12 則相關新聞：利多 0 則 / 中性 11 則 / 利空 1 則，加權情緒分數 -4.8（中性）。",
+        "summary": "近期共分析 12 則相關新聞：利多 1 則 / 中性 10 則 / 利空 1 則，加權情緒分數 +2.1（中性）。",
         "articles": [
+          {
+            "title": "推0050與00985A勝過不配息ETF？50歲靠配息年出國3次網揭抱住關鍵| 存股族愛ETF | 股市",
+            "source": "UDN",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EVHB4Yk10SWVRMW9ZQ1BiQ2ZqMmpIb01lMndDU2p1YU9NWnpqWG9rY2dLcUNsN09vR2FvbUlaMHFvQ0V2dUppMW96SGcxUEF1eXpkS0hNSHp2NnVSVy1aenpYc3U4MXc?oc=5",
+            "published_at": "2026-12-28 21:39",
+            "date": "2026-12-28",
+            "sentiment_label": "中性",
+            "sentiment_score": 0.0,
+            "keywords": []
+          },
           {
             "title": "0050帳面賺50%不想賣！還有200萬該丟00919嗎？「現金流迷思」內行曝關鍵盲點",
             "source": "FTNN 新聞網",
@@ -4602,8 +4616,8 @@
           },
           {
             "title": "417萬股東哀嚎！0050遭外資提款逾4億元 「這正向型ETF」被砍1.5萬張淪最慘苦主",
-            "source": "Yahoo股市",
-            "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQTDlIODBGWlJzRnRCa0tHelhfTmtqUE04a0g3aVJmNUtnbGtsYU5GdWprM1QzNkFvZHFVS191TTZPZG9HQUkxbExUUFBrSUFDWktjYTdWYXJzVnhIUlA3ZEp2T2NKZm9EamRLa1M0Z1pQeklZdXljYWpuRzF2WGZ2ZzZYN1NVcE41eXFaUmtKWXhjaDl2YnVqbmhCN2JVQ2RGNmpScGJ5NWdwTDVIMm0xUVc1YVpiTVdjT0ZHdXJlSDFhT2MtZlNGYW1mWmswZ1owWGIyNDRucV9ZMEZJdEZlQllXSXZpRFJQOHlWZFNWTTYwb3lzb21NWXRDWV82ZEdON0ZMel9IVWdrRl9NSnpQblIzZXRrbFhZbkVncFRQYjNUX1RkN1lIOW0teG4wUXlVbmc5Ym5xalpHYTNpNDEyZ082bUVDeFl0R1Y3RTRuS2diZmEwLTg1Vi1fTEstQWZnTTN0RVlqel9NQ2VHWFdQdHZoMWJENHdfMnFHQXBpVUpURmZXSzNHamR2b0lFb241dC1UbGRBVWhhdmV0ZTU3VzVBRHFfTGtQblE?oc=5",
+            "source": "FTNN 新聞網",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxWFkzWDdkSktpTTR5Rjc5WERUVlpNRDBCMVRWOGNOUDhXN2huRXVQMjdxcjlZN0FFM0hJX2lwQWJkQk1Jd2w4a0VyOA?oc=5",
             "published_at": "2026-12-28 18:30",
             "date": "2026-12-28",
             "sentiment_label": "中性",
@@ -4666,14 +4680,16 @@
             "keywords": []
           },
           {
-            "title": "ETF熱！0050交易人數增74% 00878更飆121% | NOWNEWS今日新聞",
-            "source": "LINE TODAY",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HZ0VMRm92QWIxUFJBcEJvVk1xMUtObVc2VnhXLW1TZkg5NktHSU1rR3dWWkJUTkdwVXhhLU5kcWFvWVFSNDBGVGhQemN6Uk1yU3JLMTNR?oc=5",
-            "published_at": "2026-12-28 11:12",
+            "title": "台股震盪存股族不退場！11月0050交易人數暴增74% 00878更飆121% | 股匯投資 | 財經",
+            "source": "NOWnews今日新聞",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3NHlxRklfY3BVUnlJa1g1RHpWamN3UGtDY1FZXzBOZG4xeW9IdW1tcGdXeXNpNzA0NGU1VWNKbHJ4eF9sbjNnMkUxbEQ?oc=5",
+            "published_at": "2026-12-28 10:45",
             "date": "2026-12-28",
-            "sentiment_label": "中性",
-            "sentiment_score": 0.0,
-            "keywords": []
+            "sentiment_label": "利多",
+            "sentiment_score": 0.8,
+            "keywords": [
+              "暴增"
+            ]
           },
           {
             "title": "主動式ETF年終考幾乎全輸0050！唯00985A最貼近揭「上漲動能、下跌防禦」策略 | 存股族愛ETF | 股市",
@@ -4689,30 +4705,20 @@
             ]
           },
           {
+            "title": "0050 元大台灣50 - 台股年底震盪ETF 受益人數變化出爐這類型最受青睞- 股市爆料同學會",
+            "source": "CMoney",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpUDFlbmRuT2JfMjlMMjItVm1uNXFIajhySmNEck4tZDlNRGNnSVA2dkhmUlREU1BGVWNoQnpNTUUxemdXTTNNZG4tY3V6SnZUTF9ab1Ftc3E?oc=5",
+            "published_at": "2026-12-27 23:44",
+            "date": "2026-12-27",
+            "sentiment_label": "中性",
+            "sentiment_score": 0.0,
+            "keywords": []
+          },
+          {
             "title": "00878含息報酬43%打敗0050！539萬存股族今年到底贏在哪？看懂高股息與市值型的真相與轉變",
             "source": "vocus.cc",
             "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91TkZSRlloQldtZkplZXFHU3hjcTFzZE8taU1MSTcxb3ZjZ001akZ6cTVqQ2hldWh0bDZmRDZfOVdnRmxDWjRvcGU5am5DbzlnODBQME5wYk5oRHRYcWfSAWNBVV95cUxPVG5aa0RoNmQwNVJtM3pXVmhuNE9xS0V3YmxKd3NxX2VXYS1TZVdwZ1VtTnFGcEx1RkppTkktZ2Q0NVlOSVVOcUpuWHp0YlV2LThtVkJrbEVMTGlCM25fR0FjQ0U?oc=5",
             "published_at": "2026-12-27 21:07",
-            "date": "2026-12-27",
-            "sentiment_label": "中性",
-            "sentiment_score": 0.0,
-            "keywords": []
-          },
-          {
-            "title": "0050 元大台灣50 - . - 股市爆料同學會",
-            "source": "CMoney",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hajRfUFNWd3pySC1FS2lJOEVsbHdNRUFXN1k1c0N2dE13R2RVRFpQckoyOWVvVFhaemdaZDFLTGt6ZjNqdnV2ZE9WZWpIMGdUcnlLZVZMZ2Q?oc=5",
-            "published_at": "2026-12-27 18:25",
-            "date": "2026-12-27",
-            "sentiment_label": "中性",
-            "sentiment_score": 0.0,
-            "keywords": []
-          },
-          {
-            "title": "0050 元大台灣50 - 奶茶賣比較貴，為什麼客人還照買？ - 股市爆料同學會",
-            "source": "CMoney",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5waFFqdWN3NU1fV2UycVlZanJUN0h6eDBGdGRILWx0endESUo3QU80MGcwaEFPdHF3LTFTMlMzRlBqenh6OUotVnJxN3NELUp0QVFZZ2ladFg?oc=5",
-            "published_at": "2026-12-27 18:11",
             "date": "2026-12-27",
             "sentiment_label": "中性",
             "sentiment_score": 0.0,
@@ -4722,11 +4728,11 @@
         "fetch_errors": []
       },
       "composite": {
-        "total_score": -17.1,
+        "total_score": -15.4,
         "label": "中性偏空",
         "breakdown": {
           "technical": -12.5,
-          "news": -1.2,
+          "news": 0.5,
           "ml": -3.4
         },
         "weights": {
